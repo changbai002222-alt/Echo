@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --echo-bg: #faf7f2;
+  --echo-surface: #fffdf9;
+  --echo-surface-muted: #f3ede3;
+  --echo-border: #e5ddd0;
+  --echo-ink: #2c2a27;
+  --echo-muted: #6f685f;
+  --echo-accent: #a65d37;
+  --echo-accent-hover: #8d4d2c;
+  --echo-sage: #4f6d5a;
+  --echo-danger: #9e4747;
+}
+
+body {
+  background-color: var(--echo-bg);
+  color: var(--echo-ink);
+  font-family:
+    "Noto Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
